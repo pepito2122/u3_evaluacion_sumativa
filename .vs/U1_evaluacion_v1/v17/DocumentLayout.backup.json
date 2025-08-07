@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alumno\\Downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\alumno\\downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\views\\inicioproyectoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:views\\inicioproyectoes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\alumno\\downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\views\\inicioproyectoes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:views\\inicioproyectoes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\alumno\\downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\views\\detalleproyectoes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:views\\detalleproyectoes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\alumno\\downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\views\\detalleproyectoes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:views\\detalleproyectoes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\alumno\\downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\alumno\\downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\Views\\InicioProyectoes\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\InicioProyectoes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Alumno\\Downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\Views\\InicioProyectoes\\Index.cshtml",
+              "RelativeToolTip": "Views\\InicioProyectoes\\Index.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAEAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T16:01:27.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\Views\\InicioProyectoes\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\InicioProyectoes\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Alumno\\Downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\Views\\InicioProyectoes\\Details.cshtml*",
+              "RelativeToolTip": "Views\\InicioProyectoes\\Details.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T15:55:47.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\Alumno\\Downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T15:24:16.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\Views\\DetalleProyectoes\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\DetalleProyectoes\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Alumno\\Downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\Views\\DetalleProyectoes\\Create.cshtml",
+              "RelativeToolTip": "Views\\DetalleProyectoes\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T15:22:55.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\Views\\DetalleProyectoes\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\DetalleProyectoes\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Alumno\\Downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\Views\\DetalleProyectoes\\Delete.cshtml",
+              "RelativeToolTip": "Views\\DetalleProyectoes\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T15:22:50.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Alumno\\Downloads\\u3_evaluacion_sumativa-master (1)\\u3_evaluacion_sumativa-master\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T15:12:38.533Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
